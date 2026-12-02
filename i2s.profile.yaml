@@ -21,9 +21,9 @@ model_policy:
       model: gpt-6.2-sol
     - provider: copilot
       model: gemini-4-hydrogen
-  approved_session_models: [claude-sonnet-5.5, gpt-6.2-sol]
+  approved_session_models: [claude-sonnet-5.5, gpt-6.2-sol, gemini-4-hydrogen]
 session_models:
-  copilot: gpt-6.2-sol
+  copilot: gemini-4-hydrogen
 copilot:
   cli_policy_enabled: true
 tool_register:
@@ -38,7 +38,7 @@ tool_review:
   note: Local Copilot CLI/tool use approved on 2026-11-06. This personal-namespace demo does not prove production organization-policy enforcement.
 model_review:
   status: approved-for-synthetic-demo
-  judge_update: gemini-4-hydrogen approved by the demo operator on 2026-12-02 as the isolated judge only; session models are unchanged. Not production approval.
+  judge_update: gemini-4-hydrogen approved by the demo operator on 2026-12-02 as the isolated judge and the session (agent) model. Not production approval.
   update: gpt-6.2-sol approved by the demo operator on 2026-12-02 for interview and isolated judge, replacing claude-sonnet-5.5 as the active model for cost. Not production approval.
   note: Sonnet 5.5 approved for interview and isolated judge on 2026-11-06. Official Copilot CLI login and the isolated stdin/token live canary succeeded with the demo account. Recheck with doctor --live-judge on each environment; this is not production approval.
   pinning_exception: User approved the isolated Copilot design using CLI/model ID without an immutable backend revision; this is not model approval.
