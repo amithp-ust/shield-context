@@ -9,7 +9,7 @@ components:
     data_classes: [pii]
     regions: [US]
     depends_on: [CM-UW-RULES]
-    owns: [GL-0001, GL-0003, GL-0004, GL-0006]
+    owns: [GL-0001, GL-0003, GL-0004, GL-0006, GL-0011]
     owner_team: Policy platform
   - id: CM-UW-RULES
     name: Shield underwriting rules
@@ -31,7 +31,7 @@ components:
     data_classes: [pii, financial]
     regions: [US]
     depends_on: [CM-POLICY, CM-FRAUD, CM-BILLING]
-    owns: [GL-0002, GL-0008, GL-0009]
+    owns: [GL-0002, GL-0008, GL-0009, GL-0010, GL-0012, GL-0013, GL-0014]
     owner_team: Claims platform
   - id: CM-FRAUD
     name: Shield fraud scoring
