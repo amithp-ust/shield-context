@@ -64,13 +64,13 @@ terms:
     status: draft
     term: Claim decision
     aka: [adjudication, decided claim]
-    definition: The point at which the claims service sets a claim's status and paid amount; the deductible and coverage in force at that point are the decision-time values stored with the claim.
+    definition: The point at which the claims service decides a claim's payout and sets its status and paid amount; the deductible and coverage in force at that point are the decision-time values stored with the claim. A claim in manual review has no decision yet.
     related: [GL-0002, GL-0008]
   - id: GL-0013
     owner: Claims platform
     status: draft
     term: Reason code
-    definition: A machine-readable value in a claim explanation that names why a payout is lower than the claimed amount, such as deductible, coverage limit, both, or under review.
+    definition: A machine-readable value in a claim explanation that names why a payout is lower than the claimed amount, such as deductible, coverage limit, both, or a breakdown that is unavailable for an older claim. A claim in manual review has no payout decision and therefore no reason code; it shows only the under-review message.
     related: [GL-0009, GL-0010]
   - id: GL-0014
     owner: Claims platform
