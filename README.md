@@ -16,7 +16,7 @@ the absence of other relationships.
 
 - `i2s.profile.yaml`: accelerator-compatible Copilot surface and handoff configuration.
   The demo operator approved `claude-sonnet-5.5` for the interview and isolated judge,
-  with local Copilot CLI `1.0.105`. This approval is limited to synthetic demo data;
+  with local Copilot CLI `1.0.115`. This approval is limited to synthetic demo data;
   local CLI login and the isolated judge live canary succeeded on 2026-11-06.
   Repeat `doctor --live-judge` on each session environment.
   Metadata validation does not prove a working judge. Accelerator `doctor` must REFUSE

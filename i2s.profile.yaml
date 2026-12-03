@@ -9,7 +9,7 @@ judge:
   provider: copilot
   model: gemini-4-hydrogen
   version: service-managed
-  cli_version: "1.0.105"
+  cli_version: "1.0.115"
   allow_unpinned_model: true
   allow_mock: false
   credentials: client-issued
