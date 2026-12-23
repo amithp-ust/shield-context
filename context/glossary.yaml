@@ -79,3 +79,9 @@ terms:
     aka: [manual_review, under review]
     definition: The claim state in which no decision on the payout has been made yet because the fraud score calls for review; the customer-facing wording is "under review".
     related: [GL-0008, GL-0007]
+  - id: GL-0015
+    owner: Claims platform
+    status: draft
+    term: Claims Business Owner
+    definition: A business role responsible for defining the exact customer-facing claim-explanation wording for partial-payment reasons, including deductible, coverage limit, or both.
+    related: [GL-0009, GL-0013]
